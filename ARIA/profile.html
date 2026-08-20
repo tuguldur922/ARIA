@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Миний профайл | ARIA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <script>(function(){var t=localStorage.getItem('ariaTheme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
+  <header class="site-header">
+    <div class="logo-area">
+      <a href="index.html"><img src="logo.png" alt="Aria logo" class="logo-img"></a>
+      <span class="shop-name">ARIA</span>
+    </div>
+    <nav class="main-nav">
+      <a href="about.html" data-i18n="nav_about">Бидний тухай</a>
+      <a href="men.html" data-i18n="nav_men">Эрэгтэй</a>
+      <a href="women.html" data-i18n="nav_women">Эмэгтэй</a>
+      <a href="sale.html" data-i18n="nav_sale">Хямдрал</a>
+    </nav>
+    <div class="lang-switch" id="lang-switch">
+      <button type="button" class="lang-switch-btn" id="lang-switch-btn" aria-haspopup="true" aria-expanded="false">
+        <span id="lang-switch-flag">🇬🇧</span><span id="lang-switch-code">EN</span>
+      </button>
+      <div class="lang-switch-menu" id="lang-switch-menu">
+        <button type="button" data-lang="en">🇬🇧 English</button>
+        <button type="button" data-lang="mn">🇲🇳 Монгол</button>
+        <button type="button" data-lang="es">🇪🇸 Español</button>
+        <button type="button" data-lang="fr">🇫🇷 Français</button>
+        <button type="button" data-lang="ja">🇯🇵 日本語</button>
+      </div>
+    </div>
+    <div class="theme-switch" id="theme-switch">
+      <button type="button" class="theme-switch-btn" id="theme-switch-btn" aria-label="Change theme">
+        <span class="theme-swatch-dot" id="theme-switch-dot"></span>
+      </button>
+    </div>
+    <div class="currency-switch" id="currency-switch">
+      <button type="button" class="currency-switch-btn" id="currency-switch-btn" aria-haspopup="true" aria-expanded="false">
+        <span id="currency-switch-code">USD</span>
+      </button>
+      <div class="currency-switch-menu" id="currency-switch-menu">
+        <button type="button" data-currency="USD">$ USD</button>
+        <button type="button" data-currency="EUR">€ EUR</button>
+        <button type="button" data-currency="GBP">£ GBP</button>
+        <button type="button" data-currency="JPY">¥ JPY</button>
+        <button type="button" data-currency="MNT">₮ MNT</button>
+      </div>
+    </div>
+    <div class="header-icons">
+      <a href="signin.html" class="icon-link" id="signin-link" data-i18n="nav_signin">Нэвтрэх</a>
+      <a href="wishlist.html" class="icon-link"><span data-i18n="nav_wishlist">Хадгалсан</span><span id="wishlist-badge" class="cart-badge"></span></a>
+      <a href="cart.html" class="icon-link"><span data-i18n="nav_cart">Сагс</span><span id="cart-badge" class="cart-badge"></span></a>
+      <a href="search.html" class="icon-link" data-i18n="nav_search">Хайх</a>
+    </div>
+  </header>
+
+  <div class="page-content profile-page">
+    <h1 data-i18n="my_profile_title">Миний профайл</h1>
+
+    <div class="profile-avatar-wrap">
+      <img id="profile-avatar-img" class="profile-avatar" src="" alt="Profile picture">
+      <div id="profile-avatar-fallback" class="profile-avatar profile-avatar-fallback"></div>
+      <label for="profile-avatar-upload" class="profile-avatar-edit" data-i18n="change_photo">Зураг солих</label>
+      <input type="file" id="profile-avatar-upload" accept="image/*" hidden>
+    </div>
+
+    <form class="simple-form" id="profile-edit-form">
+      <input type="text" id="profile-edit-name" placeholder="Нэр" required data-i18n-placeholder="name_placeholder">
+      <input type="email" id="profile-edit-email" placeholder="Имэйл" required data-i18n-placeholder="email_placeholder">
+      <button type="submit" class="btn-primary" data-i18n="save_btn">Хадгалах</button>
+    </form>
+
+    <button type="button" id="profile-logout" class="profile-logout" data-i18n="logout_btn">Гарах</button>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-columns">
+<div class="footer-col"><h3 data-i18n="footer_resources">Нөөц</h3><a href="find-a-store.html" data-i18n="footer_find_store">Дэлгүүр хайх</a><a href="become-a-member.html" data-i18n="footer_become_member">Гишүүн болох</a><a href="get-help.html" data-i18n="footer_get_help">Тусламж авах</a><a href="footwear.html" data-i18n="footer_footwear">Гутал</a></div>
+<div class="footer-col"><h3 data-i18n="footer_help">Тусламж &amp; Дэмжлэг</h3><a href="order-status.html" data-i18n="footer_order_status">Захиалгын төлөв</a><a href="shipping-delivery.html" data-i18n="footer_shipping">Хүргэлт</a><a href="returns.html" data-i18n="footer_returns">Буцаалт</a><a href="contact-us.html" data-i18n="footer_contact">Холбоо барих</a></div>
+<div class="footer-col"><h3 data-i18n="footer_privacy_col">Нууцлал</h3><a href="privacy-policy.html" data-i18n="footer_privacy_policy">Нууцлалын бодлого</a><a href="feedback.html" data-i18n="footer_feedback">Санал хүсэлт</a><a href="payment-options.html" data-i18n="footer_payment">Төлбөрийн сонголт</a></div>
+<div class="footer-col"><h3 data-i18n="footer_terms_col">Нөхцөл</h3><a href="official-store.html" data-i18n="footer_official_store">Албан ёсны дэлгүүр</a><a href="terms-of-use.html" data-i18n="footer_terms_of_use">Ашиглалтын нөхцөл</a></div>
+    </div>
+    <div class="social-icons">
+      <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">FB</a>
+      <a href="https://x.com" target="_blank" rel="noopener" aria-label="X">X</a>
+      <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+      <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok">TT</a>
+      <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube">YT</a>
+    </div>
+    <div class="newsletter">
+      <p data-i18n="newsletter_text">Aria-гийн мэдээллийг цаг тухайд нь авахын тулд бүртгүүлнэ үү</p>
+      <form class="newsletter-form" onsubmit="newsletterSubmit(event)">
+        <input type="email" placeholder="Таны имэйл" required data-i18n-placeholder="newsletter_email_placeholder">
+        <select><option data-i18n="country_us">Америк</option><option data-i18n="country_ca">Канад</option><option data-i18n="country_uk">Их Британи</option><option data-i18n="country_other">Бусад</option></select>
+        <button type="submit" class="btn-primary" data-i18n="newsletter_button">Одоо бүртгүүлэх</button>
+      </form>
+    </div>
+    <p class="copyright"><span data-i18n="copyright_text">&copy; 2026 ARIA. Бүх эрх хуулиар хамгаалагдсан.</span></p>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
